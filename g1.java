@@ -21,4 +21,5 @@ public class g1 {
 class garden{
 
         static String flawer="pink";
+        
 }

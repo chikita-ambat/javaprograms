@@ -3,7 +3,7 @@ import javax.sound.sampled.SourceDataLine;
 public class cs10 {
         public static void main(String[] args) {
 
-               // bus b=new bus();
+               bus b=new bus();
 
                 //b.name="redbus";
                 //b.no=2345;
@@ -16,6 +16,8 @@ public class cs10 {
                 
                 System.out.println(bus.name);
                 System.out.println(bus.no);
+
+                b.start();
                
         }
         

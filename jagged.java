@@ -24,7 +24,7 @@ public class jagged {
         arr[2][2]=70;
         arr[2][3]=80;
 
-        for(int i=0;i<arr.length;i++)
+        for(int i=0;i<3;i++)
         {
             for(int j=0;j<arr[i].length;j++)
             {
