@@ -1,5 +1,5 @@
 class star10{
-    public static void main(sss[] args) {
+    public static void main(String[] args) {
         
 
         for(int i=1;i<=4;i++)

@@ -1,6 +1,6 @@
 public class star9 {
 
-    public static void main(sss[] args) {
+    public static void main(String[] args) {
         
         for(int i=1;i<=4;i++) // main row
         {

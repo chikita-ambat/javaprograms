@@ -1,7 +1,7 @@
 public class heart {
     
-    public static void main(sss[] args) {
-        sss message = "I LOVE YOU SHASHI";
+    public static void main(String[] args) {
+        String message = "I LOVE YOU SHASHI";
         int n = 10;
         // Simple ASCII Heart with Message
         for (int i = 0; i < n; i++) {
